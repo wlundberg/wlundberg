@@ -1,26 +1,28 @@
 <picture>
   <source media="(max-width: 1011.98px)" srcset="assets/spacing.png">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/fox-dark.gif">
-  <img align="right" src="assets/fox-light.gif" alt="">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/orbit-dark.gif">
+  <img align="right" src="assets/orbit-light.gif" alt="">
 </picture>
 
-### Hi, I’m William Lundberg 👋
+### Hi, I’m William 👋
 
-I’m an independent researcher in Sweden interested in artificial intelligence and mathematics.
+I’m based in Sweden, where I’m building an AI startup in stealth.
 
-I use computers to search for counterexamples and Lean 4 to check proofs.
+In my spare time, I work on graph theory and formalize proofs in Lean&nbsp;4.
 
 <p align="center">
   <picture>
     <source media="(min-width: 1012px)" srcset="assets/spacing.png">
-    <source media="(prefers-color-scheme: dark)" srcset="assets/fox-dark.gif">
-    <img src="assets/fox-light.gif" alt="">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/orbit-dark.gif">
+    <img src="assets/orbit-light.gif" alt="">
   </picture>
 </p>
 
 ---
 
-### [A counterexample to the target pebbling conjecture](https://wlundberg.github.io/target-pebbling-conjecture/)
+### Math research
+
+**[A counterexample to the target pebbling&nbsp;conjecture](https://wlundberg.github.io/target-pebbling-conjecture/)**
 
 On a graph I constructed with 92 vertices, 2,159 pebbles always suffice to deliver two to any one vertex. Yet 2,160 can fall short of delivering one to each of two specified vertices at the same time.
 
