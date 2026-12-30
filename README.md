@@ -1,10 +1,10 @@
 <div>
 <a href="https://wlundberg.github.io/dragon/"><picture>
   <source media="(max-width: 1011.98px)" srcset="assets/spacing.png" width="1" height="1">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/valley.png">
-  <source media="(prefers-color-scheme: dark)" type="image/webp" srcset="assets/valley-dark.webp">
-  <source media="(prefers-color-scheme: light)" type="image/webp" srcset="assets/valley-light.webp">
-  <img align="right" src="assets/valley.png" width="300" alt="Play Suntrail, a snow lynx adventure">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/solstice.png">
+  <source media="(prefers-color-scheme: dark)" type="image/webp" srcset="assets/solstice-dark.webp">
+  <source media="(prefers-color-scheme: light)" type="image/webp" srcset="assets/solstice-light.webp">
+  <img align="right" src="assets/solstice.png" width="300" alt="Play Suntrail, a snow lynx adventure">
 </picture></a>
 </div>
 
@@ -17,10 +17,10 @@ In my spare time, I work on graph theory and formalize proofs in Lean&nbsp;4.
 <p align="center">
   <a href="https://wlundberg.github.io/dragon/"><picture>
     <source media="(min-width: 1012px)" srcset="assets/spacing.png" width="1" height="1">
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/valley.png">
-    <source media="(prefers-color-scheme: dark)" type="image/webp" srcset="assets/valley-dark.webp">
-    <source media="(prefers-color-scheme: light)" type="image/webp" srcset="assets/valley-light.webp">
-    <img src="assets/valley.png" width="300" alt="Play Suntrail, a snow lynx adventure">
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/solstice.png">
+    <source media="(prefers-color-scheme: dark)" type="image/webp" srcset="assets/solstice-dark.webp">
+    <source media="(prefers-color-scheme: light)" type="image/webp" srcset="assets/solstice-light.webp">
+    <img src="assets/solstice.png" width="300" alt="Play Suntrail, a snow lynx adventure">
   </picture></a><br clear="both">
   <picture>
     <source media="(min-width: 1200px)" srcset="assets/spacing.png" width="64%" height="1">
