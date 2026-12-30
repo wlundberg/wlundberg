@@ -1,7 +1,7 @@
 <picture>
   <source media="(max-width: 1011.98px)" srcset="assets/spacing.png">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/starship-dark.gif">
-  <img align="right" src="assets/starship-light.gif" alt="">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/fox-dark.gif">
+  <img align="right" src="assets/fox-light.gif" alt="">
 </picture>
 
 ### Hi, I’m William Lundberg 👋
@@ -13,8 +13,8 @@ I use computers to search for counterexamples and Lean 4 to check proofs.
 <p align="center">
   <picture>
     <source media="(min-width: 1012px)" srcset="assets/spacing.png">
-    <source media="(prefers-color-scheme: dark)" srcset="assets/starship-dark.gif">
-    <img src="assets/starship-light.gif" alt="">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/fox-dark.gif">
+    <img src="assets/fox-light.gif" alt="">
   </picture>
 </p>
 
