@@ -1,12 +1,10 @@
-<div>
-<a href="https://wlundberg.github.io/dragon/"><picture>
+<picture>
   <source media="(max-width: 1011.98px)" srcset="assets/spacing.png" width="1" height="1">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/passage.png">
-  <source media="(prefers-color-scheme: dark)" type="image/webp" srcset="assets/passage-dark.webp">
-  <source media="(prefers-color-scheme: light)" type="image/webp" srcset="assets/passage-light.webp">
-  <img align="right" src="assets/passage.png" width="300" alt="Play Suntrail, a snow leopard adventure">
-</picture></a>
-</div>
+  <source media="(prefers-color-scheme: dark)" type="image/webp" srcset="assets/hop-dark.webp">
+  <source media="(prefers-color-scheme: light)" type="image/webp" srcset="assets/hop-light.webp">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/orbit-dark.gif">
+  <img align="right" src="assets/orbit-light.gif" width="300" alt="">
+</picture>
 
 ### Hi, I’m William 👋
 
@@ -15,19 +13,13 @@ I’m based in Sweden, where I’m building an AI startup in stealth.
 In my spare time, I work on graph theory and formalize proofs in Lean&nbsp;4.
 
 <p align="center">
-  <a href="https://wlundberg.github.io/dragon/"><picture>
-    <source media="(min-width: 1012px)" srcset="assets/spacing.png" width="1" height="1">
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/passage.png">
-    <source media="(prefers-color-scheme: dark)" type="image/webp" srcset="assets/passage-dark.webp">
-    <source media="(prefers-color-scheme: light)" type="image/webp" srcset="assets/passage-light.webp">
-    <img src="assets/passage.png" width="300" alt="Play Suntrail, a snow leopard adventure">
-  </picture></a><br clear="both">
   <picture>
-    <source media="(min-width: 1200px)" srcset="assets/spacing.png" width="64%" height="1">
-    <source media="(min-width: 1100px)" srcset="assets/spacing.png" width="57%" height="1">
-    <source media="(min-width: 1012px)" srcset="assets/spacing.png" width="51%" height="1">
-    <img src="assets/spacing.png" width="1" height="1" alt="">
-  </picture><a href="https://wlundberg.github.io/dragon/">Play game ↗</a>
+    <source media="(min-width: 1012px)" srcset="assets/spacing.png" width="1" height="1">
+    <source media="(prefers-color-scheme: dark)" type="image/webp" srcset="assets/hop-dark.webp">
+    <source media="(prefers-color-scheme: light)" type="image/webp" srcset="assets/hop-light.webp">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/orbit-dark.gif">
+    <img src="assets/orbit-light.gif" width="300" alt="">
+  </picture>
 </p>
 
 ---
