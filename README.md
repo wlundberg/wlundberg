@@ -1,9 +1,6 @@
 <picture>
   <source media="(max-width: 1011.98px)" srcset="assets/spacing.png" width="1" height="1">
-  <source media="(prefers-color-scheme: dark)" type="image/webp" srcset="assets/hop-dark.webp">
-  <source media="(prefers-color-scheme: light)" type="image/webp" srcset="assets/hop-light.webp">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/orbit-dark.gif">
-  <img align="right" src="assets/orbit-light.gif" width="300" alt="">
+  <img align="right" src="assets/garden-90s.gif" width="300" alt="">
 </picture>
 
 ### Hi, I’m William 👋
@@ -15,10 +12,7 @@ In my spare time, I work on graph theory and formalize proofs in Lean&nbsp;4.
 <p align="center">
   <picture>
     <source media="(min-width: 1012px)" srcset="assets/spacing.png" width="1" height="1">
-    <source media="(prefers-color-scheme: dark)" type="image/webp" srcset="assets/hop-dark.webp">
-    <source media="(prefers-color-scheme: light)" type="image/webp" srcset="assets/hop-light.webp">
-    <source media="(prefers-color-scheme: dark)" srcset="assets/orbit-dark.gif">
-    <img src="assets/orbit-light.gif" width="300" alt="">
+    <img src="assets/garden-90s.gif" width="300" alt="">
   </picture>
 </p>
 
